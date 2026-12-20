@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="300" height="300">
+  <defs>
+    
+    <path id="arco-superior" d="M 55,200 A 145,145 0 1,1 345,200" />
+    
+    <path id="arco-inferior" d="M 48,200 A 152,152 0 0,0 352,200" />
+  </defs>
+
+  
+  <path d="M 35,175 A 167,167 0 0,1 365,175" fill="none" stroke="#231F20" stroke-width="5" stroke-linecap="round" />
+  <path d="M 35,225 A 167,167 0 0,0 365,225" fill="none" stroke="#231F20" stroke-width="5" stroke-linecap="round" />
+
+  
+  <path d="M 92,155 A 118,118 0 0,1 308,155" fill="none" stroke="#231F20" stroke-width="4.5" stroke-linecap="round" />
+  <path d="M 92,245 A 118,118 0 0,0 308,245" fill="none" stroke="#231F20" stroke-width="4.5" stroke-linecap="round" />
+
+  
+  <g transform="translate(36, 200)" fill="#780626">
+    <polygon points="0,-12 3,-3 12,0 3,3 0,12 -3,3 -12,0 -3,-3" />
+    <circle cx="0" cy="-22" r="3" />
+    <circle cx="0" cy="22" r="3" />
+  </g>
+
+  
+  <g transform="translate(364, 200)" fill="#780626">
+    <polygon points="0,-12 3,-3 12,0 3,3 0,12 -3,3 -12,0 -3,-3" />
+    <circle cx="0" cy="-22" r="3" />
+    <circle cx="0" cy="22" r="3" />
+  </g>
+
+  
+  <text fill="#231F20" font-family="&#39;Inter&#39;, &#39;Arial&#39;, sans-serif" font-weight="800" font-size="25" letter-spacing="7">
+    <textPath href="#arco-superior" startOffset="50%" text-anchor="middle">
+      FORBAS
+    </textPath>
+  </text>
+
+  
+  <text fill="#231F20" font-family="&#39;Inter&#39;, &#39;Arial&#39;, sans-serif" font-weight="800" font-size="21" letter-spacing="4">
+    <textPath href="#arco-inferior" startOffset="50%" text-anchor="middle">
+      AMÉRICA DO SUL
+    </textPath>
+  </text>
+
+  
+  <g transform="rotate(-10, 200, 200)" text-anchor="middle" fill="#780626" font-family="&#39;Oswald&#39;, &#39;Impact&#39;, &#39;Arial Narrow&#39;, sans-serif" font-weight="900">
+    <text x="200" y="190" font-size="44" letter-spacing="1.5">MELHORES</text>
+    <text x="200" y="234" font-size="38" letter-spacing="1">EMPREGADORES</text>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 250" width="500" height="250">
+  
+  <g fill="#000000" fill-opacity="0.28">
+    <path d="M 30 70 L 46 38 L 63 38 L 49 70 L 63 70 L 63 102 L 30 102 Z" />
+    <path d="M 71 70 L 87 38 L 104 38 L 90 70 L 104 70 L 104 102 L 71 102 Z" />
+  </g>
+
+  
+  <g fill="#000000" fill-opacity="0.28">
+    <path d="M 396 105 L 429 105 L 429 137 L 413 169 L 396 169 L 410 137 L 396 137 Z" />
+    <path d="M 437 105 L 470 105 L 470 137 L 454 169 L 437 169 L 451 137 L 437 137 Z" />
+  </g>
+</svg>
