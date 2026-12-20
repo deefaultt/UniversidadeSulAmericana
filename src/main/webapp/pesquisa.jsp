@@ -2,6 +2,7 @@
     pageEncoding="UTF-8"%>
 <%@ taglib prefix="tags" tagdir="/WEB-INF/tags" %>
 <%@ page import="java.util.List, br.com.universidade.model.Conteudo" %>
+<%@ taglib uri="jakarta.tags.core" prefix="c" %>
 <!doctype html>
 <html>
 <head>
