@@ -13,10 +13,9 @@ A Brazilian university website, featuring information on how to apply, news, eve
 ## 🚀 Features
 
 ### 🌐 Institutional & Student Portal
-- **Admissions & Enrollment ("Estude Conosco"):** Information on entrance exams (*vestibular*), application deadlines, and admission guidelines.
-- **Academic Programs & Areas:** Browsing across multiple faculties and study areas (e.g., Engineering & Computing, Medicine, Law, Business, Arts & Sciences).
+- **Admissions & Enrollment:** Information on admissions. 
+- **Academic Programs & Areas:** Browsing across multiple faculties. 
 - **News & Events Feed:** Dynamic showcase of university news, academic lectures, and cultural events.
-- **Campus Visit Scheduling:** Dedicated section for booking individual, group, or self-guided campus tours.
 - **Site Search & Navigation:** Quick search functionality alongside structured menus for Scientific Research, Careers, Corporate partnerships, and university divisions.
 
 ### 🛠️ Faculty Self-Service Portal (CRUD Management)
