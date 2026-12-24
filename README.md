@@ -72,7 +72,9 @@ To run this project in your pc, just go to the url:
 
 # 📹 Video 
 
-https://github.com/user-attachments/assets/0f15a20f-c98c-4f7b-b521-3e497a8120fc
+https://github.com/user-attachments/assets/2347e6bb-cbaa-4316-93e5-20e079e14e70
+
+
 
 
 
